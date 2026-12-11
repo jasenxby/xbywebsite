@@ -177,6 +177,20 @@
   background-size: cover;
   background-position: center;
   mix-blend-mode: darken;
+  /* 上下浮动动画：不同周期与延迟形成自然错峰 */
+  animation: fh-float-bob 4s ease-in-out infinite;
+}
+@keyframes fh-float-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-14px); }
+}
+.fh-float.f1 { animation-duration: 4.2s; animation-delay: 0s; }
+.fh-float.f2 { animation-duration: 3.6s; animation-delay: -1.2s; }
+.fh-float.f3 { animation-duration: 4.6s; animation-delay: -2s; }
+.fh-float.f4 { animation-duration: 3.9s; animation-delay: -0.7s; }
+/* 尊重系统减弱动效偏好 */
+@media (prefers-reduced-motion: reduce) {
+  .fh-float { animation: none; }
 }
 .fh-float.f1 { left: 58px;  top: 121px; width: 113px; height: 113px; }
 .fh-float.f2 { left: 0;     top: 256px; width: 104px; height: 104px; }
