@@ -1,0 +1,63 @@
+---
+import Base from '../layouts/Base.astro';
+
+const experience = [
+  { period: '2021 — Now', title: 'Senior UI / Interaction Designer', org: '某互联网公司' },
+  { period: '2019 — 2021', title: 'UI Designer', org: '某初创公司' },
+];
+const skills = [
+  'User Interface Design',
+  'Interaction Design & Prototyping',
+  'Design System Building',
+  'Motion & Micro-interactions',
+  'Figma / Sketch / Principle',
+  'HTML / CSS / JavaScript 基础实现',
+];
+---
+<Base title="About — Jasen Xie">
+  <section class="about-hero wrap">
+    <p class="hero-kicker fade-up">About me</p>
+    <h1 class="hero-title fade-up d1" style="font-size: clamp(38px, 6vw, 72px);">
+      Designer with a <em>builder's mindset</em>.
+    </h1>
+  </section>
+
+  <div class="about-grid wrap">
+    <div class="about-avatar reveal">
+      <!-- 替换为你的照片：<img src="/me.jpg" alt="Jasen" /> -->
+      <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" aria-label="Portrait placeholder">
+        <rect width="400" height="500" fill="#1b1b20" />
+        <circle cx="200" cy="190" r="70" fill="#2a2a30" />
+        <ellipse cx="200" cy="380" rx="110" ry="90" fill="#2a2a30" />
+      </svg>
+    </div>
+
+    <div class="about-content reveal">
+      <h2>你好，我是 Jasen</h2>
+      <p>
+        我是一名专注于 UI 与交互体验的设计师。我相信好的设计不仅关乎美学，
+        更关乎理解用户、梳理逻辑，并在每一个细节里传递品质感。
+      </p>
+      <p>
+        我喜欢动手验证想法 —— 从高保真原型到可交互的前端 demo，
+        这个网站就是我用 Astro 亲手搭建的。
+      </p>
+
+      <div class="about-list">
+        <h3>Experience</h3>
+        <ul>
+          {experience.map((e) => (
+            <li><span>{e.period}</span><span>{e.title} · {e.org}</span></li>
+          ))}
+        </ul>
+      </div>
+
+      <div class="about-list">
+        <h3>Skills</h3>
+        <ul>
+          {skills.map((s) => <li><span>{s}</span></li>)}
+        </ul>
+      </div>
+    </div>
+  </div>
+</Base>

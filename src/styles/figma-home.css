@@ -1,0 +1,198 @@
+/* ============================================================
+   figma-home.css — Figma 节点 21:6「个人网站 / Section 1」1:1 还原样式
+   设计基准: 1440×804（首页变体）
+   ============================================================ */
+:root {
+  /* Figma 颜色 Token 映射（用途边界见 IMPLEMENTATION_PLAN.md） */
+  --fig-primary: rgb(20, 23, 55);          /* #141737 标题文字 + 激活 pill 背景 */
+  --fig-secondary: rgb(102, 108, 124);     /* #666c7c 副文案 / 未激活导航 */
+  --fig-logo: rgb(32, 33, 64);             /* #202140 仅 XIEZHEN logo 矢量 */
+  --fig-icon: rgb(153, 157, 168);          /* #999da8 仅联系方式图标 */
+  --fig-chip-bg: rgba(255, 255, 255, 0.8); /* 联系卡片背景 */
+  --fig-chip-shadow: 0px 6px 10px 0px rgba(0, 45, 135, 0.05),
+    inset 2px 4px 8px 0px rgba(141, 141, 141, 0.05); /* Figma effects */
+}
+
+/* ---------- 顶部导航（节点 5:10） ---------- */
+.fh-header { position: relative; z-index: 10; }
+.fh-bar {
+  max-width: 1440px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 48px;
+  padding: 24px 80px;
+}
+.fh-logo { display: inline-flex; align-items: center; }
+.fh-logo svg { width: 136px; height: 18px; display: block; }
+.fh-nav {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 24px;
+}
+.fh-nav a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 6px 12px;
+  border-radius: 100px;
+  font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--fig-secondary);
+  text-decoration: none;
+}
+.fh-nav a.active {
+  gap: 4px;
+  background: var(--fig-primary);
+  color: rgb(255, 255, 255);
+  font-weight: 500;
+}
+/* hover 态 Figma 未设计，仅轻微加深文字色（工程补全，不改变设计数值） */
+.fh-nav a:not(.active):hover { color: var(--fig-primary); }
+
+/* ---------- 首页整区（节点 1:2，整图背景） ---------- */
+.fh-page {
+  width: 100%;
+  min-height: 100vh;
+  /* FIGMA DEVIATION: 节点 1:2 的背景图片填充实为整屏 mockup 截图（含导航/标题/人物烘焙内容），
+     直接还原会与真实 HTML 元素重影。按多点位取样（左上 #ede8e2 / 顶中 #e2e1dd / 右上 #d1d2dc / 右下 #d8dde5）
+     以线性渐变近似原照片背景质感，页面元素按 Figma 结构单独还原。
+     （原设计值：IMAGE fill scaleMode=CROP） */
+  background: linear-gradient(135deg, #ede8e2 0%, #e2e1dd 35%, #d1d2dc 100%);
+  /* FIGMA DEVIATION: 根节点 1px 黑色描边判定为 Figma 画布边框，未还原（原设计值：1px solid rgb(0,0,0)） */
+}
+
+/* ---------- Hero（节点 6:3440） ---------- */
+.fh-hero {
+  max-width: 1440px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  min-height: 720px;
+}
+
+/* 左列：文案（节点 40:8） */
+.fh-hero-left {
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 24px;
+  padding-left: 80px;
+}
+.fh-hero-title {
+  font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  font-size: 48px;
+  font-weight: 600;
+  text-align: left;
+  color: var(--fig-primary);
+  line-height: 1.2;
+  white-space: pre-line; /* 保留 Figma 文本节点中的换行 */
+}
+.fh-hero-sub {
+  font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  text-align: left;
+  color: var(--fig-secondary);
+  white-space: pre-line;
+}
+
+/* 联系卡片行（节点 15:107） */
+.fh-chips {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 16px;
+}
+.fh-chip {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 8px 16px;
+  background: var(--fig-chip-bg);
+  box-shadow: var(--fig-chip-shadow);
+  border-radius: 12px;
+}
+.fh-chip svg { width: 16px; height: 16px; display: block; }
+.fh-chip span {
+  font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--fig-primary);
+}
+
+/* 右列：视觉区（节点 9:7，720×720 绝对定位） */
+.fh-hero-right {
+  flex: 1 1 0;
+  min-height: 720px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.fh-visual {
+  position: relative;
+  width: 720px;
+  height: 720px;
+  max-width: 100%;
+}
+/* 径向渐变底（节点 134:241） */
+.fh-visual-glow {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 720px;
+  height: 720px;
+  background: radial-gradient(circle, rgb(217, 217, 217) 74.9%, rgba(217, 217, 217, 0) 100%);
+}
+/* 角色主图（节点 134:242） */
+.fh-visual-char {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 720px;
+  height: 720px;
+  object-fit: cover;
+  background-position: center;
+}
+/* 浮动图标（节点 9:14 / 132:46 / 132:190 / 133:198） */
+.fh-float {
+  position: absolute;
+  background-size: cover;
+  background-position: center;
+}
+.fh-float.f1 { left: 58px;  top: 121px; width: 113px; height: 113px; }
+.fh-float.f2 { left: 0;     top: 256px; width: 104px; height: 104px; }
+.fh-float.f3 { left: 549px; top: 323px; width: 104px; height: 104px; }
+.fh-float.f4 { left: 540px; top: 148px; width: 122px; height: 122px; }
+
+/* ---------- 响应式（设计稿仅桌面 1440，属工程补全预案④） ---------- */
+@media (max-width: 1100px) {
+  .fh-hero { flex-direction: column; min-height: auto; padding: 40px 0; }
+  .fh-hero-left { padding-left: 24px; padding-right: 24px; align-items: center; text-align: center; }
+  .fh-hero-title, .fh-hero-sub { text-align: center; }
+  .fh-chips { flex-wrap: wrap; justify-content: center; }
+  .fh-hero-right { width: 100%; min-height: 0; }
+  .fh-visual {
+    margin: 0 auto;
+    transform: scale(0.62);
+    transform-origin: top center;
+    height: calc(720px * 0.62);
+  }
+}
+@media (max-width: 560px) {
+  .fh-bar { padding: 24px 20px; gap: 20px; flex-wrap: wrap; }
+  .fh-nav { gap: 12px; }
+  .fh-hero-title { font-size: 34px; }
+  .fh-visual { transform: scale(0.46); height: calc(720px * 0.46); }
+}

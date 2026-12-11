@@ -1,0 +1,26 @@
+---
+interface Props {
+  index: number;
+  title: string;
+  subtitle: string;
+  tags: string[];
+  cover: string;
+  href: string;
+}
+
+const { index, title, subtitle, tags, cover, href } = Astro.props;
+const num = String(index + 1).padStart(2, '0');
+---
+<a href={href} class="work-row reveal">
+  <div class="work-info">
+    <p class="work-index">{num}</p>
+    <h3 class="work-title">{title}</h3>
+    <p class="work-desc">{subtitle}</p>
+    <div class="work-tags">
+      {tags.map((tag) => <span class="tag">{tag}</span>)}
+    </div>
+  </div>
+  <div class="work-cover">
+    <img src={cover} alt={title} loading="lazy" />
+  </div>
+</a>

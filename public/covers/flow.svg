@@ -1,0 +1,17 @@
+<svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6c5ce7" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#171130"/>
+    </linearGradient>
+    <radialGradient id="h" cx="0.7" cy="0.25" r="0.8">
+      <stop offset="0" stop-color="#6c5ce7" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#171130" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="#171130"/>
+  <rect width="800" height="500" fill="url(#h)"/>
+  <circle cx="600" cy="120" r="180" fill="url(#g)" opacity="0.35"/>
+  <circle cx="160" cy="400" r="120" fill="#6c5ce7" opacity="0.18"/>
+  <text x="72" y="430" font-family="Georgia, serif" font-size="84" font-style="italic" fill="#6c5ce7">Flow</text>
+</svg>

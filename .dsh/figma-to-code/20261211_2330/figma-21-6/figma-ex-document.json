@@ -1,0 +1,202 @@
+{
+  "fileKey": "bCKUbpGp6hmZn5ayX39iUo",
+  "documentName": "个人网站",
+  "editorType": "figma",
+  "apiVersion": "1.0.0",
+  "currentPage": {
+    "id": "0:1",
+    "name": "Page 1",
+    "childCount": 3,
+    "children": [
+      {
+        "id": "21:6",
+        "name": "Section 1",
+        "type": "SECTION",
+        "visible": true,
+        "locked": false,
+        "x": -66,
+        "y": -149,
+        "width": 3460,
+        "height": 1102,
+        "absoluteBoundingBox": {
+          "x": -66,
+          "y": -149,
+          "width": 3460,
+          "height": 1102
+        },
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.20000000298023224,
+              "g": 0.20000000298023224,
+              "b": 0.20000000298023224
+            },
+            "boundVariables": {}
+          }
+        ],
+        "strokes": [],
+        "strokeWeight": 1,
+        "strokeAlign": "INSIDE",
+        "cornerRadius": 2,
+        "childCount": 2
+      },
+      {
+        "id": "137:2",
+        "name": "3bDWivSyZkmu8GIWdsaX6K 1",
+        "type": "RECTANGLE",
+        "visible": true,
+        "locked": false,
+        "x": 87,
+        "y": 1442,
+        "width": 1884,
+        "height": 1102,
+        "rotation": 0,
+        "absoluteBoundingBox": {
+          "x": 87,
+          "y": 1442,
+          "width": 1884,
+          "height": 1102
+        },
+        "opacity": 1,
+        "blendMode": "PASS_THROUGH",
+        "fills": [
+          {
+            "type": "IMAGE",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "scaleMode": "CROP",
+            "scalingFactor": 0.5,
+            "filters": {
+              "exposure": 0.07000000029802322,
+              "contrast": -0.19999999552965164,
+              "saturation": 0,
+              "temperature": 0.05999999865889549,
+              "tint": 0,
+              "highlights": 0.28999999165534973,
+              "shadows": -0.20000000298023224
+            },
+            "imageTransform": [
+              [
+                1.0000885725021362,
+                0,
+                0
+              ],
+              [
+                0,
+                1.0000001192092896,
+                0
+              ]
+            ],
+            "imageHash": "ac3d01a726551bdef01759988ffb7141cc087ea2"
+          }
+        ],
+        "strokes": [],
+        "strokeWeight": 1,
+        "strokeAlign": "INSIDE",
+        "cornerRadius": 0,
+        "effects": [],
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "layoutAlign": "INHERIT",
+        "layoutGrow": 0,
+        "layoutPositioning": "AUTO"
+      },
+      {
+        "id": "138:137",
+        "name": "image 6",
+        "type": "RECTANGLE",
+        "visible": true,
+        "locked": false,
+        "x": 1971,
+        "y": 1581,
+        "width": 2048,
+        "height": 1536,
+        "rotation": 0,
+        "absoluteBoundingBox": {
+          "x": 1971,
+          "y": 1581,
+          "width": 2048,
+          "height": 1536
+        },
+        "opacity": 1,
+        "blendMode": "PASS_THROUGH",
+        "fills": [
+          {
+            "type": "IMAGE",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "scaleMode": "FILL",
+            "scalingFactor": 0.5,
+            "rotation": 0,
+            "filters": {
+              "exposure": 0,
+              "contrast": 0,
+              "saturation": 0,
+              "temperature": 0,
+              "tint": 0,
+              "highlights": 0,
+              "shadows": 0
+            },
+            "imageTransform": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0
+              ]
+            ],
+            "imageHash": "46881939660f4d547d7d49e55cf41a9dfe7f9582"
+          }
+        ],
+        "strokes": [],
+        "strokeWeight": 1,
+        "strokeAlign": "INSIDE",
+        "cornerRadius": 0,
+        "effects": [],
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "layoutAlign": "INHERIT",
+        "layoutGrow": 0,
+        "layoutPositioning": "AUTO"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "0:1",
+      "name": "Page 1",
+      "isCurrent": true,
+      "childCount": 3
+    },
+    {
+      "id": "111:21",
+      "name": "参考",
+      "isCurrent": false,
+      "childCount": 0
+    }
+  ],
+  "selectionCount": 1,
+  "viewport": {
+    "center": {
+      "x": 1969.7368668222034,
+      "y": 813.157904940629
+    },
+    "zoom": 0.3799999952316284,
+    "bounds": {
+      "x": -678.9473769407194,
+      "y": -968.4210647836618,
+      "width": 5297.368487525846,
+      "height": 3563.1579394485816
+    }
+  }
+}
