@@ -59,11 +59,11 @@
 .fh-page {
   width: 100%;
   min-height: 100vh;
-  /* FIGMA DEVIATION: 节点 1:2 的背景图片填充实为整屏 mockup 截图（含导航/标题/人物烘焙内容），
-     直接还原会与真实 HTML 元素重影。按多点位取样（左上 #ede8e2 / 顶中 #e2e1dd / 右上 #d1d2dc / 右下 #d8dde5）
-     以线性渐变近似原照片背景质感，页面元素按 Figma 结构单独还原。
-     （原设计值：IMAGE fill scaleMode=CROP） */
-  background: linear-gradient(135deg, #ede8e2 0%, #e2e1dd 35%, #d1d2dc 100%);
+  /* 真实背景照片（设计稿 mockup 截图中提取的纯净底图 bg.jpg） */
+  background-image: url('/figma/home/bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
   /* FIGMA DEVIATION: 根节点 1px 黑色描边判定为 Figma 画布边框，未还原（原设计值：1px solid rgb(0,0,0)） */
 }
 
@@ -165,11 +165,13 @@
   object-fit: cover;
   background-position: center;
 }
-/* 浮动图标（节点 9:14 / 132:46 / 132:190 / 133:198） */
+/* 浮动图标（节点 9:14 / 132:46 / 132:190 / 133:198）
+   素材按设计师要求使用 darken 混合模式融入底图 */
 .fh-float {
   position: absolute;
   background-size: cover;
   background-position: center;
+  mix-blend-mode: darken;
 }
 .fh-float.f1 { left: 58px;  top: 121px; width: 113px; height: 113px; }
 .fh-float.f2 { left: 0;     top: 256px; width: 104px; height: 104px; }
