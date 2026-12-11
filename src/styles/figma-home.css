@@ -200,11 +200,11 @@
 /* 笔记本屏幕白光闪烁（叠加在角色图之上的光晕层） */
 .fh-screen-glow {
   position: absolute;
-  /* 贴合屏幕上缘、位于屏幕与人脸之间，随屏幕倾角旋转 */
-  left: 205px;
-  top: 295px;
-  width: 250px;
-  height: 140px;
+  /* 更贴合屏幕面板区域，随屏幕倾角旋转 */
+  left: 170px;
+  top: 340px;
+  width: 230px;
+  height: 130px;
   /* 偏黄的暖白光 */
   background: radial-gradient(ellipse at center, rgba(255, 232, 168, 1) 0%, rgba(255, 232, 168, 0.55) 40%, rgba(255, 232, 168, 0) 72%);
   filter: blur(8px);
