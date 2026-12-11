@@ -184,10 +184,10 @@
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-14px); }
 }
-.fh-float.f1 { animation-duration: 4.2s; animation-delay: 0s; }
-.fh-float.f2 { animation-duration: 3.6s; animation-delay: -1.2s; }
-.fh-float.f3 { animation-duration: 4.6s; animation-delay: -2s; }
-.fh-float.f4 { animation-duration: 3.9s; animation-delay: -0.7s; }
+.fh-float.f1 { animation-duration: 2.2s; animation-delay: 0s; }
+.fh-float.f2 { animation-duration: 1.9s; animation-delay: -0.6s; }
+.fh-float.f3 { animation-duration: 2.4s; animation-delay: -1.1s; }
+.fh-float.f4 { animation-duration: 2s; animation-delay: -0.4s; }
 /* 尊重系统减弱动效偏好 */
 @media (prefers-reduced-motion: reduce) {
   .fh-float { animation: none; }
