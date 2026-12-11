@@ -167,6 +167,8 @@
   height: 720px;
   object-fit: cover;
   background-position: center;
+  /* 设计师要求：角色图同样使用 darken 混合模式融入底图 */
+  mix-blend-mode: darken;
 }
 /* 浮动图标（节点 9:14 / 132:46 / 132:190 / 133:198）
    素材按设计师要求使用 darken 混合模式融入底图 */
