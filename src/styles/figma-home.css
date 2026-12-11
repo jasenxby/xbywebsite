@@ -197,6 +197,30 @@
 .fh-float.f3 { left: 549px; top: 323px; width: 104px; height: 104px; }
 .fh-float.f4 { left: 540px; top: 148px; width: 122px; height: 122px; }
 
+/* 笔记本屏幕白光闪烁（叠加在角色图之上的光晕层） */
+.fh-screen-glow {
+  position: absolute;
+  left: 190px;
+  top: 385px;
+  width: 260px;
+  height: 160px;
+  background: radial-gradient(ellipse at center, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0) 70%);
+  filter: blur(10px);
+  mix-blend-mode: screen;
+  pointer-events: none;
+  animation: fh-screen-flicker 2.4s ease-in-out infinite;
+}
+@keyframes fh-screen-flicker {
+  0%, 100% { opacity: 0.5; transform: scale(1); }
+  28% { opacity: 1; transform: scale(1.1); }
+  42% { opacity: 0.55; transform: scale(1); }
+  58% { opacity: 0.9; transform: scale(1.06); }
+  74% { opacity: 0.45; transform: scale(0.98); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fh-screen-glow { animation: none; }
+}
+
 /* ---------- 响应式（设计稿仅桌面 1440，属工程补全预案④） ---------- */
 @media (max-width: 1100px) {
   .fh-hero { flex-direction: column; min-height: auto; padding: 40px 0; }
