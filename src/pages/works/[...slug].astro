@@ -1,0 +1,62 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+
+export async function getStaticPaths() {
+  const works = (await getCollection('works')).sort((a, b) => a.data.order - b.data.order);
+  return works.map((work, i) => ({
+    params: { slug: work.id },
+    props: { work, next: works[(i + 1) % works.length] },
+  }));
+}
+
+const { work, next } = Astro.props;
+const { Content } = await render(work);
+---
+<Base title={work.data.title + ' — Jasen Xie'} description={work.data.subtitle}>
+  <section class="detail-hero wrap">
+    <p class="hero-kicker fade-up">{work.data.year} · {work.data.role}</p>
+    <h1 class="detail-title fade-up d1">{work.data.title}</h1>
+    <p class="hero-sub fade-up d2">{work.data.subtitle}</p>
+  </section>
+
+  <div class="wrap">
+    <dl class="detail-meta reveal">
+      <div>
+        <dt>Year</dt>
+        <dd>{work.data.year}</dd>
+      </div>
+      <div>
+        <dt>Role</dt>
+        <dd>{work.data.role}</dd>
+      </div>
+      {work.data.client && (
+        <div>
+          <dt>Client</dt>
+          <dd>{work.data.client}</dd>
+        </div>
+      )}
+      <div>
+        <dt>Tags</dt>
+        <dd>{work.data.tags.join(', ')}</dd>
+      </div>
+    </dl>
+
+    <div class="detail-cover reveal">
+      <img src={work.data.cover} alt={work.data.title} />
+    </div>
+  </div>
+
+  <article class="prose wrap">
+    <Content />
+  </article>
+
+  <section class="next-project">
+    <div class="wrap reveal">
+      <a href={'/works/' + next.id + '/'}>
+        <p class="next-label">Next project</p>
+        <h2 class="next-title">{next.data.title}</h2>
+      </a>
+    </div>
+  </section>
+</Base>

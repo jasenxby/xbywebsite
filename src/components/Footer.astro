@@ -1,0 +1,21 @@
+---
+const year = new Date().getFullYear();
+const socials = [
+  { label: 'Dribbble', href: 'https://dribbble.com/' },
+  { label: 'Behance', href: 'https://www.behance.net/' },
+  { label: 'GitHub', href: 'https://github.com/jasenxby' },
+  { label: 'Email', href: 'mailto:hello@jasenxiechen.com' },
+];
+---
+<footer class="site-footer" id="contact">
+  <div class="footer-inner wrap">
+    <p class="footer-copy">© {year} Jasen Xie. Designed & built with Astro.</p>
+    <div class="footer-social">
+      {socials.map((s) => (
+        <a href={s.href} target={s.href.startsWith('http') ? '_blank' : undefined} rel="noopener">
+          {s.label}
+        </a>
+      ))}
+    </div>
+  </div>
+</footer>

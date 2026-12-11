@@ -1,0 +1,40 @@
+---
+// 作品列表页（项目接线，见 IMPLEMENTATION_PLAN.md 不确定项①）
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+
+const works = (await getCollection('works')).sort((a, b) => a.data.order - b.data.order);
+---
+<Base title="作品 — 谢宸 Jasen">
+  <section class="fh-hero-left works-list-page">
+    <h1 class="fh-hero-title">Selected Works</h1>
+    <p class="fh-hero-sub">UI / Interaction Design Portfolio</p>
+    <ul class="works-list">
+      {works.map((w) => (
+        <li>
+          <a href={'/works/' + w.id + '/'}>
+            <span>{w.data.title}</span>
+            <span>{w.data.year}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+</Base>
+<style>
+  .works-list-page {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 96px 80px;
+  }
+  .works-list { list-style: none; margin-top: 48px; width: 100%; }
+  .works-list li a {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(20, 23, 55, 0.12);
+    color: var(--fig-primary);
+    font-size: 18px;
+  }
+  .works-list li a span:last-child { color: var(--fig-secondary); font-size: 14px; }
+</style>
