@@ -28,6 +28,7 @@
 |---------|------------|-----------|------|
 | 节点 1:2 背景 | IMAGE fill（整屏 mockup 截图） | /figma/home/bg.jpg（设计师提供的纯净底图） | 原始 mockup 含烘焙内容会重影，已由设计师提供纯净照片底图替换 |
 | 根节点描边 | 1px solid rgb(0,0,0) | 未还原 | 判定为 Figma 画布边框 |
+| 节点 134:241 光晕 | radial-gradient(circle, rgb(217,217,217) 74.9%, transparent 100%) | radial-gradient(circle, rgb(217,217,217) 0%, rgba(217,217,217,0) 65%) | CSS circle 半径按 farthest-corner 计算会形成矩形硬边，改为从中心平滑衰减 |
 | hover 态 | 无设计 | 未激活导航 hover 文字加深 | 交互态工程补全，不改变设计数值 |
 | 响应式 | 仅 1440 桌面 | ≤1100px 列布局、视觉区缩放 | 工程补全预案 |
 

@@ -153,7 +153,10 @@
   top: 0;
   width: 720px;
   height: 720px;
-  background: radial-gradient(circle, rgb(217, 217, 217) 74.9%, rgba(217, 217, 217, 0) 100%);
+  /* FIGMA DEVIATION: CSS radial-gradient 的 circle 半径按 farthest-corner 计算，
+     原设计值（rgb(217,217,217) 74.9% → transparent 100%）会形成覆盖整个方块的矩形硬边。
+     保持 Figma 色值不变，改为从中心 0% 起平滑衰减，消除边缘。 */
+  background: radial-gradient(circle, rgb(217, 217, 217) 0%, rgba(217, 217, 217, 0) 65%);
 }
 /* 角色主图（节点 134:242） */
 .fh-visual-char {
