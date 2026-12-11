@@ -200,14 +200,17 @@
 /* 笔记本屏幕白光闪烁（叠加在角色图之上的光晕层） */
 .fh-screen-glow {
   position: absolute;
-  left: 190px;
-  top: 385px;
-  width: 260px;
-  height: 160px;
-  background: radial-gradient(ellipse at center, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0) 70%);
-  filter: blur(10px);
+  /* 贴合屏幕上缘、位于屏幕与人脸之间，随屏幕倾角旋转 */
+  left: 205px;
+  top: 295px;
+  width: 250px;
+  height: 140px;
+  /* 偏黄的暖白光 */
+  background: radial-gradient(ellipse at center, rgba(255, 232, 168, 0.95) 0%, rgba(255, 232, 168, 0) 70%);
+  filter: blur(12px);
   mix-blend-mode: screen;
   pointer-events: none;
+  transform: rotate(-14deg);
   animation: fh-screen-flicker 2.4s ease-in-out infinite;
 }
 @keyframes fh-screen-flicker {
